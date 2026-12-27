@@ -1,0 +1,11 @@
+# Данные стенда (не коммитим)
+stand/prometheus/data/
+stand/grafana/data/
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Системные
+.DS_Store
+Thumbs.db
